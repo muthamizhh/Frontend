@@ -1,0 +1,12 @@
+<form (ngSubmit)="onSubmit()" #userForm="ngForm">
+  <label>Name:</label>
+  <input type="text" name="name" [(ngModel)]="formData.name" required>
+
+  <label>Email:</label>
+  <input type="email" name="email" [(ngModel)]="formData.email" required>
+
+  <label>Age:</label>
+  <input type="number" name="age" [(ngModel)]="formData.age" required>
+
+  <button type="submit">Submit</button>
+</form>
